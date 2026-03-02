@@ -7,7 +7,17 @@ Frontend Developer | Angular Specialist
 
 ## 📸 Project Screenshot
 
-![Portfolio Preview](./assets/portfolio-preview.png)
+### 🏠 Hero Section
+![Hero Section](./assets/portfolio_header.png)
+
+### 👩‍💻 About Section
+![About Section](./assets/portfolio_about.png)
+
+### 🚀 Projects Section
+![Projects Section](./assets/portfolio_projects.png)
+
+### 📬 Contact Section
+![Contact Section](./assets/portfolio_contact.png)
 
 ## 🛠 Tech Stack
 
