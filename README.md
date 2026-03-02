@@ -14,7 +14,7 @@ Frontend Developer | Angular Specialist
 ![About Section](./assests/portfolio_about.png)
 
 ### 🚀 Projects Section
-![Projects Section](./assets/portfolio_projects.png)
+![Projects Section](./assests/portfolio_projects.png)
 
 ### 📬 Contact Section
 ![Contact Section](./assests/portfolio_projects.png)
