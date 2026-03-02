@@ -1,0 +1,393 @@
+@import url(utils.css);
+
+/* ================= ROOT ================= */
+:root {
+  --primary: #4f46e5;
+  --bgDark: #0c0c0c;
+  --white: #fafafa;
+  --secondary: #003b32;
+  --bgLight: #f3f4f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+h2 span{
+    color: #0077b5;;
+}
+
+/* ================= HEADER ================= */
+header {
+  background: var(--bgDark);
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+
+header nav a {
+  color: var(--white);
+  margin-left: 25px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: var(--primary);
+}
+
+.logo img {
+  width: 80px;
+  border-radius: 10px;
+  margin: 5px;
+  padding:5px;
+}
+ /*.social-icon{
+    width: 50px;
+    height: 50px;
+}*/
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background: white;
+  border-radius: 50%;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.social-icon {
+  width: 22px;
+}
+
+.social-icons a:hover {
+  background: var(--primary);
+  transform: translateY(-5px);
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: var(--bgDark);
+  color: var(--white);
+  padding: 100px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-left,
+.hero-right {
+  flex: 1;
+}
+
+.hero-left img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero-right h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-right span {
+  color: var(--primary);
+}
+
+.hero-right h3 {
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.hero-right p {
+  margin-bottom: 25px;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #3730a3;
+}
+
+.btn-outline {
+  padding: 12px 28px;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  margin-left: 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 15px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: var(--primary);
+}
+
+/* ================= ABOUT ================= */
+.about {
+  padding: 80px 0;
+  background: var(--bgLight);
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-left img {
+  width: 280px;
+  border-radius: 15px;
+}
+
+.about-right h2 {
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.about-right p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.skills h2 {
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+/* ================= PROJECTS ================= */
+.projects {
+  padding: 80px 0;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project-card {
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.btn-small {
+  margin-top: 10px;
+  padding: 8px 18px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+  padding: 80px 0;
+  text-align: center;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  resize: none;
+  height: 120px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: var(--bgDark);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  header nav {
+    flex-direction: column;
+  }
+
+  header nav a {
+    margin: 10px 0;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left img {
+    width: 220px;
+  }
+
+  .about-left img {
+    width: 220px;
+  }
+
+  .project-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero-right h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-right p {
+    font-size: 14px;
+  }
+
+  .about-right h2,
+  .projects h2,
+  .skills h2 {
+    font-size: 1.6rem;
+  }
+}
+
+#thank-you {
+  margin-top: 20px;
+  padding: 20px;
+  background: #e6f7ff;
+  border-radius: 10px;
+  text-align: center;
+  color: #0077b5;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
